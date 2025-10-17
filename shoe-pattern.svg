@@ -1,0 +1,13 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="shoePattern" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+      <!-- Shoe Icon -->
+      <g opacity="0.03" transform="translate(25, 25)">
+        <path d="M3 18v-6a9 9 0 0 1 18 0v6" fill="none" stroke="white" stroke-width="2"/>
+        <path d="M21 19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3h18v3z" fill="white"/>
+        <path d="M8 10a4 4 0 0 1 8 0" fill="none" stroke="white" stroke-width="2"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="200" height="200" fill="url(#shoePattern)"/>
+</svg>
